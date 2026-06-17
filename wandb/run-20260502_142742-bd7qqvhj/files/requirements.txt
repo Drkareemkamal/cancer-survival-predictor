@@ -94,7 +94,7 @@ anyio==4.13.0
 MarkupSafe==3.0.3
 certifi==2026.4.22
 nvidia-cusparse-cu12==12.3.1.170
-tornado==6.5.5
+tornado==6.5.7
 annotated-types==0.7.0
 sympy==1.13.1
 nvidia-nvtx-cu12==12.4.127
