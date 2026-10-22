@@ -23,7 +23,7 @@ pexpect==4.9.0
 Pygments==2.20.0
 debugpy==1.8.20
 autograd==1.8.0
-pillow==12.2.0
+pillow==12.3.0
 cuda-pathfinder==1.5.4
 wandb==0.26.1
 typer==0.25.1
